@@ -15,10 +15,10 @@ while True:
     choice = input("Enter your choice: ")
 
     if choice == "1":
-        bs.create_accont()
+        bs.create_account()
         
     elif choice == "2":
-        bs.display_account()
+        bs.display_accounts()
 
     elif choice == "3":
         bs.search_account()

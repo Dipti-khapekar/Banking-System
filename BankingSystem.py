@@ -9,7 +9,7 @@ class Bankingsystem:
         holder_name = input("Enter your Name: ")
         initial_balance = float(input("Enter Initial Balance: ₹"))
 
-        account = BankAccount(account_number,holder_name,initial_balace)
+        account = BankAccount(account_number,holder_name,initial_balance)
         self.accounts.append(account)
         print("Account Created successfully!")
 
