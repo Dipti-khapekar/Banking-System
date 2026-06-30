@@ -31,8 +31,8 @@ class Bankingsystem:
 
         for account in self.accounts:
             amount = int(input("Enter Amount to Deposit:"))
-            if amount <= self.initial_balance:
-                self.initial_balance =+ amount
+            if amount <= account.balance:
+                account.balance =+ amount
                 print("Deposit successfully!")
             else:
                 print("Insufficiant amount!")
